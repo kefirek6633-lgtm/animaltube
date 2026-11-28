@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<script>var F=location.protocol==="file:",P=F?"":"/";function I(n){return P+n}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AnimalTube – filmy o zwierzętach tworzone przez społeczność</title>
+<meta name="description" content="AnimalTube to platforma wideo o zwierzętach. Wrzucaj, oglądaj i obserwuj filmiki z psami, kotami, ptakami i dzikimi zwierzętami od ludzi z całego świata.">
+<meta name="keywords" content="filmy o zwierzętach, zwierzaki wideo, psy, koty, ptaki, animaltube, śmieszne zwierzęta">
+<meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#ff6a00">
+<script>document.write('<link rel="icon" type="image/png" sizes="32x32" href="'+I("favicon-32.png")+'"><link rel="icon" type="image/png" sizes="16x16" href="'+I("favicon-16.png")+'"><link rel="apple-touch-icon" sizes="180x180" href="'+I("favicon-180.png")+'">'+(F?"":'<link rel="shortcut icon" href="/favicon.ico"><link rel="manifest" href="/site.webmanifest">'))</script>
+<meta name="application-name" content="AnimalTube">
+<meta name="author" content="AnimalTube">
+<meta name="publisher" content="AnimalTube">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AnimalTube">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="alternate" hreflang="pl" href="%SITE%/">
+<link rel="alternate" hreflang="x-default" href="%SITE%/">
+<link rel="canonical" id="canon" href="%SITE%/">
+<meta property="og:site_name" content="AnimalTube">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="AnimalTube – filmy o zwierzętach od społeczności">
+<meta property="og:description" content="Wrzucaj i oglądaj filmiki o zwierzętach. Obserwuj kanały, lajkuj i komentuj.">
+<meta property="og:url" content="%SITE%/">
+<meta property="og:image" content="%SITE%/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Logo AnimalTube – pomarańczowy przycisk play z łapką">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AnimalTube – filmy o zwierzętach od społeczności">
+<meta name="twitter:description" content="Wrzucaj i oglądaj filmiki o zwierzętach.">
+<meta name="twitter:image" content="%SITE%/og-image.jpg">
+<meta name="twitter:image:alt" content="Logo AnimalTube">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"AnimalTube","url":"%SITE%/","inLanguage":"pl","description":"Platforma wideo o zwierzętach tworzona przez społeczność."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"AnimalTube","url":"%SITE%/","logo":"%SITE%/og-image.jpg","description":"Platforma wideo o zwierzętach tworzona przez społeczność."}</script>
+<style>
+:root{--bg:#fff;--bg2:#f7f3ef;--tx:#1d1410;--mu:#6d5f56;--bd:#e9e0d8;--or:#ff6a00;--or2:#e85d00;--card:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17110d;--bg2:#241a14;--tx:#f6eee8;--mu:#b3a398;--bd:#3a2d24;--card:#1e1510;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17110d;--bg2:#241a14;--tx:#f6eee8;--mu:#b3a398;--bd:#3a2d24;--card:#1e1510;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:inherit}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+button,input,select,textarea{font:inherit;color:inherit}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--bd);display:flex;align-items:center;gap:12px;padding:8px 14px}
+header img.lg{height:40px;cursor:pointer}
+.search{flex:1;max-width:560px;margin:0 auto;display:flex}
+.search input{flex:1;min-width:0;border:1px solid var(--bd);background:var(--bg2);padding:9px 14px;border-radius:20px 0 0 20px}
+.search button{border:1px solid var(--bd);border-left:0;background:var(--bg2);padding:0 16px;border-radius:0 20px 20px 0;cursor:pointer}
+.btn{border:0;background:var(--or);color:#fff;padding:9px 16px;border-radius:20px;cursor:pointer;font-weight:600}
+.btn:hover{background:var(--or2)}.btn.g{background:var(--bg2);color:var(--tx);border:1px solid var(--bd)}.btn.on{background:var(--bg2);color:var(--tx)}
+.btn:disabled{opacity:.5;cursor:default}
+.wrap{display:flex}
+nav{width:210px;flex:none;padding:10px 8px;position:sticky;top:57px;align-self:flex-start;height:calc(100vh - 57px);overflow:auto}
+nav a{display:block;padding:10px 14px;border-radius:10px;color:var(--tx);text-decoration:none;cursor:pointer}
+nav a:hover,nav a.act{background:var(--bg2);font-weight:600}
+nav h4{margin:14px 14px 4px;color:var(--mu);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+main{flex:1;min-width:0;padding:14px 18px 60px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px}
+.chip{flex:none;border:1px solid var(--bd);background:var(--bg2);border-radius:8px;padding:6px 12px;cursor:pointer}
+.chip.act{background:var(--tx);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px 14px}
+.vc{cursor:pointer}.vc .th{aspect-ratio:16/9;border-radius:12px;background:var(--bg2) center/cover;overflow:hidden}
+.vc h3{margin:8px 0 2px;font-size:15px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mu{color:var(--mu);font-size:13px}
+.empty{text-align:center;padding:60px 16px;color:var(--mu)}.empty img{height:120px;opacity:.9}
+.watch{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px}
+.pl{position:relative;background:#000;border-radius:12px;overflow:hidden;aspect-ratio:16/9}
+.pl video{width:100%;height:100%;display:block;background:#000}
+.tag{position:absolute;left:10px;top:10px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;padding:3px 9px;border-radius:10px}
+.skip{position:absolute;right:10px;bottom:56px;background:rgba(0,0,0,.7);color:#fff;border:1px solid #fff6;border-radius:6px;padding:6px 12px;cursor:pointer}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:10px 0}
+.av{width:40px;height:40px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-weight:700;flex:none}
+.desc{background:var(--bg2);border-radius:12px;padding:12px;white-space:pre-wrap}
+.cm{display:flex;gap:10px;margin:14px 0}
+textarea,.f input,.f select{width:100%;border:1px solid var(--bd);background:var(--bg2);border-radius:10px;padding:9px 12px}
+.f{max-width:620px;display:grid;gap:12px}.f label{font-weight:600;display:grid;gap:4px}
+dialog{border:1px solid var(--bd);border-radius:14px;background:var(--bg);color:var(--tx);max-width:420px}
+dialog::backdrop{background:#0008}
+#ck{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:720px;margin:auto;background:var(--card);border:1px solid var(--bd);box-shadow:0 8px 30px #0004;border-radius:14px;padding:16px;z-index:40}
+#ck[hidden]{display:none}
+.bn{background:var(--bg2);border:1px solid var(--bd);border-radius:12px;padding:10px 14px;margin-bottom:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.skipl{position:absolute;left:-999px}.skipl:focus{left:8px;top:8px;z-index:50;background:var(--or);color:#fff;padding:8px 12px;border-radius:8px}
+footer{padding:20px;color:var(--mu);font-size:13px;border-top:1px solid var(--bd);text-align:center}footer a{color:var(--or)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+@media(max-width:900px){nav{display:none}.watch{grid-template-columns:1fr}header img.lg{height:32px}}
+</style>
+</head>
+<body>
+<a class="skipl" href="#app">Przejdź do treści</a>
+<header role="banner">
+<img class="lg" id="hl" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="AnimalTube" onclick="go('home')">
+<form class="search" onsubmit="event.preventDefault();Q=this.q.value.trim();go('home')"><input name="q" id="q" placeholder="Szukaj filmów o zwierzętach" aria-label="Szukaj"><button aria-label="Szukaj">Szukaj</button></form>
+<button class="btn g" onclick="toggleTheme()">Motyw</button>
+<button class="btn" id="upb" onclick="go('upload')">Dodaj film</button>
+<button class="btn g" id="acc" onclick="login()">Zaloguj się</button>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Menu główne"></nav>
+<main id="app"><h1>AnimalTube – filmy o zwierzętach tworzone przez społeczność</h1><noscript><p>AnimalTube to platforma wideo o zwierzętach. Włącz JavaScript, aby oglądać i dodawać filmy o psach, kotach, ptakach i dzikich zwierzętach.</p></noscript></main>
+</div>
+<footer role="contentinfo">© 2026 AnimalTube · Filmy o zwierzętach od społeczności</footer>
+<dialog id="dl"><div id="dlc"></div><div class="row" style="justify-content:flex-end"><button class="btn g" onclick="dl.close()">Zamknij</button></div></dialog>
+<script>
+const INTRO=I("intro.mp4"),POSTER=I("poster.jpg"),LOGO=I("logo.png");
+const CATS=["Psy","Koty","Ptaki","Dzikie zwierzęta","Gryzonie","Akwarystyka","Zwierzęta gospodarskie","Inne"];
+let db=null,U=null,V=[],SUBS=[],LIKES=[],Q="",CAT="",view=["home"],stops=[];
+const $=s=>document.querySelector(s),app=$("#app"),dl=$("#dl");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ini=n=>(n||"?").trim()[0].toUpperCase();
+const ago=t=>{const d=(Date.now()-t)/1000;if(d<60)return"przed chwilą";const m=[[31536000,"r."],[2592000,"mies."],[86400,"dn."],[3600,"godz."],[60,"min"]];for(const[s,u]of m)if(d>=s)return Math.floor(d/s)+" "+u+" temu"};
+function toggleTheme(){const r=document.documentElement,d=getComputedStyle(r).colorScheme.includes("dark")||r.dataset.theme==="dark";r.dataset.theme=d?"light":"dark"}
+/* auth + data */
+let KEEP=null,MAIN=false;const VIEWED=new Set();
+const api=async(m,u,b)=>{const o={method:m,credentials:"same-origin",headers:{}};if(b instanceof FormData)o.body=b;else if(b){o.headers["Content-Type"]="application/json";o.body=JSON.stringify(b)}const r=await fetch(u,o);const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||"Błąd serwera");return j};
+function setU(u){U=u;$("#acc").textContent=u?u.name:"Zaloguj się";SUBS=[];LIKES=[]}
+async function load(){try{V=await api("GET","/api/videos");if(U){const s=await api("GET","/api/state");SUBS=s.subs;LIKES=s.likes}}catch(e){}render()}
+async function refresh(){const p=$("#pv");KEEP=(p&&view[0]==="watch"&&MAIN)?{id:view[1],t:p.currentTime,pa:p.paused}:null;await load()}
+function login(reg){if(U){dlc.innerHTML=`<h3>${esc(U.name)}</h3><div class="row"><button class="btn g" onclick="go('channel-${U.id}');dl.close()">Mój kanał</button><button class="btn g" onclick="logout()">Wyloguj się</button></div>`}
+ else{dlc.innerHTML=`<h3>${reg?"Załóż konto":"Zaloguj się"}</h3><div class="f"><label>Nazwa użytkownika<input id="an" maxlength="40" autocomplete="username"></label><label>Hasło<input id="ap" type="password" minlength="8" autocomplete="${reg?"new-password":"current-password"}" onkeydown="if(event.key==='Enter')auth(${!!reg})"></label><div class="mu" id="ar"></div><button class="btn" onclick="auth(${!!reg})">${reg?"Zarejestruj się":"Zaloguj się"}</button><a href="#" onclick="login(${!reg});return false" style="color:var(--or)">${reg?"Mam już konto":"Nie mam konta – załóż je"}</a></div>`}dl.showModal()}
+async function auth(reg){try{setU(await api("POST",reg?"/api/register":"/api/login",{name:$("#an").value,password:$("#ap")?.value}));dl.close();await load()}catch(e){$("#ar").textContent=e.message}}
+async function logout(){await api("POST","/api/logout");setU(null);dl.close();render()}
+async function init(){try{setU(await api("GET","/api/me"))}catch{}await load()}
+async function loadC(id){try{const c=await api("GET","/api/comments?vid="+id);$("#cn").textContent=c.length+" komentarzy";$("#cl").innerHTML=c.map(c=>`<div class="cm"><div class="av">${ini(c.name)}</div><div><b>${esc(c.name)}</b> <span class="mu">${ago(c.t)}</span><div>${esc(c.text)}</div></div></div>`).join("")}catch{}}
+/* routing */
+function go(h){if(location.pathname.startsWith("/v/")){history.pushState(null,"","/"+(h==="home"?"":"#"+h));render();scrollTo(0,0);return}location.hash=h==="home"?"":h}
+addEventListener("hashchange",render);addEventListener("popstate",render);
+function render(){
+ stops.forEach(f=>f());stops=[];
+ const h=location.hash.slice(1)||(location.pathname.startsWith("/v/")?"watch-"+location.pathname.slice(3):"home"),[p,...r]=h.split("-");view=[p,r.join("-")];
+ document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("act",a.dataset.h===p));
+ nav();
+ ({home:home,trending:()=>home(1),subs:subs,liked:liked,upload:upload,watch:watch,channel:channel}[p]||home)();
+ if(p!=="watch")seo()}
+function nav(){$("#nav").innerHTML=[["home","Strona główna"],["trending","Na czasie"],["subs","Subskrypcje"],["liked","Polubione"],["channel-"+(U?U.id:""),"Mój kanał"],["upload","Dodaj film"]].map(([h,t])=>`<a data-h="${h.split("-")[0]}" onclick="go('${h}')">${t}</a>`).join("")+`<h4>Kategorie</h4>`+CATS.map(c=>`<a onclick="CAT='${c}';go('home')">${c}</a>`).join("")}
+function seo(t,d,img,ld){document.title=t?t+" – AnimalTube":"AnimalTube – filmy o zwierzętach tworzone przez społeczność";
+ const set=(s,v)=>{const e=$(s);if(e)e.setAttribute("content",v)};const dd=d||"AnimalTube to platforma wideo o zwierzętach. Wrzucaj, oglądaj i obserwuj filmiki od społeczności.";
+ set('meta[name=description]',dd);set('meta[property="og:title"]',document.title);set('meta[property="og:description"]',dd);set('meta[name="twitter:title"]',document.title);set('meta[name="twitter:description"]',dd);
+ const OGI="%SITE%/og-image.jpg",im=img?(img.startsWith("/")?"%SITE%"+img:img):OGI;set('meta[property="og:image"]',im);set('meta[name="twitter:image"]',im);set('meta[property="og:type"]',ld?"video.other":"website");set('meta[property="og:url"]',location.href);$("#canon").href=location.href;
+ let j=$("#ldv");if(j)j.remove();if(ld){j=document.createElement("script");j.type="application/ld+json";j.id="ldv";j.textContent=JSON.stringify(ld);document.head.append(j)}}
+/* lists */
+const card=v=>`<div class="vc" onclick="go('watch-${v.id}')"><div class="th" style="background-image:url('${esc(v.thumb||POSTER)}')"></div><h3>${esc(v.title)}</h3><div class="mu">${esc(v.ownerName)}<br>${v.views||0} wyśw. · ${ago(v.createdAt)}</div></div>`;
+function list(a,msg){return a.length?`<div class="grid">${a.map(card).join("")}</div>`:`<div class="empty"><img src="${LOGO}" alt=""><p>${msg||"Na razie nie ma tu żadnych filmów."}</p><button class="btn" onclick="go('upload')">Dodaj pierwszy film</button></div>`}
+function home(tr){
+ let a=V.filter(v=>(!CAT||v.cat===CAT)&&(!Q||(v.title+" "+(v.tags||"")+" "+v.ownerName).toLowerCase().includes(Q.toLowerCase())));
+ if(tr)a=[...a].sort((x,y)=>(y.views||0)+(y.likes||0)*5-(x.views||0)-(x.likes||0)*5);
+ app.innerHTML=`<h1 class="sr">${CAT?esc(CAT)+" – filmy":"Filmy o zwierzętach"} – AnimalTube</h1>`+(U?"":`<div class="bn">Zaloguj się lub załóż konto, aby dodawać filmy, obserwować kanały i komentować.</div>`)+`<div class="chips"><span class="chip ${CAT?"":"act"}" onclick="CAT='';render()">Wszystkie</span>${CATS.map(c=>`<span class="chip ${CAT===c?"act":""}" onclick="CAT='${c}';render()">${c}</span>`).join("")}</div>`+list(a,Q?"Brak wyników dla „"+esc(Q)+"”.":"")}
+function subs(){app.innerHTML=`<h2>Subskrypcje</h2>`+list(V.filter(v=>SUBS.includes(v.owner)),"Obserwuj kanały, aby zobaczyć tu ich filmy.")}
+function liked(){app.innerHTML=`<h2>Polubione filmy</h2>`+list(V.filter(v=>LIKES.includes(v.id)),"Nie polubiono jeszcze żadnego filmu.")}
+function channel(){const id=view[1]||(U&&U.id),vs=V.filter(v=>v.owner===id);if(!id){return login()}
+ const n=vs[0]?vs[0].ownerName:(U&&U.id===id?U.name:"Kanał"),on=SUBS.includes(id);
+ app.innerHTML=`<div class="row"><div class="av" style="width:72px;height:72px;font-size:30px">${ini(n)}</div><div><h2 style="margin:0">${esc(n)}</h2><div class="mu">${vs.length} filmów</div></div>${U&&U.id!==id?`<button class="btn ${on?"on":""}" onclick="sub('${id}')">${on?"Obserwujesz":"Obserwuj"}</button>`:""}</div>`+list(vs,"Ten kanał nie ma jeszcze filmów.");seo(n,"Kanał "+n+" na AnimalTube.")}
+async function sub(ch){if(!U)return login();try{await api("POST","/api/subs/"+ch);await refresh()}catch(e){alert(e.message)}}
+/* watch */
+function watch(){const v=V.find(x=>x.id===view[1]);if(!v){app.innerHTML=`<div class="empty">Ładowanie lub film nie istnieje.</div>`;return}
+ const on=SUBS.includes(v.owner),lk=LIKES.includes(v.id),rel=V.filter(x=>x.id!==v.id).slice(0,8);
+ app.innerHTML=`<div class="watch"><div><div class="pl"><video id="pv" controls autoplay playsinline poster="${esc(v.thumb||POSTER)}"></video><span class="tag" id="tg">Intro AnimalTube</span><button class="skip" id="sk">Pomiń intro</button></div>
+ <h2 style="margin:12px 0 0">${esc(v.title)}</h2><div class="mu">${v.views||0} wyświetleń · ${ago(v.createdAt)} · ${esc(v.cat||"")}</div>
+ <div class="row"><div class="av" onclick="go('channel-${v.owner}')" style="cursor:pointer">${ini(v.ownerName)}</div><b style="cursor:pointer" onclick="go('channel-${v.owner}')">${esc(v.ownerName)}</b>${U&&U.id!==v.owner?`<button class="btn ${on?"on":""}" onclick="sub('${v.owner}')">${on?"Obserwujesz":"Obserwuj"}</button>`:""}
+ <span style="flex:1"></span><button class="btn ${lk?"":"g"}" onclick="like('${v.id}')">Lubię to · ${v.likes||0}</button><button class="btn g" onclick="share()">Udostępnij</button>${U&&U.id===v.owner?`<button class="btn g" onclick="del('${v.id}')">Usuń</button>`:""}</div>
+ <div class="desc">${esc(v.desc||"Brak opisu.")}${v.tags?`<div class="mu" style="margin-top:6px">${esc(v.tags.split(",").map(t=>"#"+t.trim().replace(/\s+/g,"")).join(" "))}</div>`:""}</div>
+ <h3 id="cn">Komentarze</h3>${U?`<div class="cm"><div class="av">${ini(U.name)}</div><div style="flex:1"><textarea id="ct" rows="2" placeholder="Dodaj komentarz"></textarea><div class="row"><button class="btn" onclick="addC('${v.id}')">Komentuj</button></div></div></div>`:`<p class="mu">Zaloguj się, aby komentować.</p>`}<div id="cl"></div></div>
+ <div><h3 style="margin-top:0">Polecane</h3><div style="display:grid;gap:14px">${rel.map(card).join("")}</div></div></div>`;
+ const pv=$("#pv"),tg=$("#tg"),sk=$("#sk");let main=false;MAIN=false;
+ const play=q=>{if(main)return;main=true;MAIN=true;tg.remove();sk.remove();pv.src=v.url;pv.play().catch(()=>{});if(q)return;VIEWED.has(v.id)||(VIEWED.add(v.id),api("POST","/api/videos/"+v.id+"/view").catch(()=>{}))};
+ if(KEEP&&KEEP.id===v.id){play(1);pv.addEventListener("loadedmetadata",()=>{pv.currentTime=KEEP.t;if(KEEP.pa)pv.pause();KEEP=null},{once:true})}else{pv.src=INTRO;pv.onended=()=>play();pv.onerror=()=>play();sk.onclick=()=>play()}
+ loadC(v.id);
+ seo(v.title,(v.desc||v.title).slice(0,155),v.thumb,{"@context":"https://schema.org","@type":"VideoObject",keywords:v.tags||"",genre:v.cat||"",inLanguage:"pl",author:{"@type":"Person",name:v.ownerName},publisher:{"@type":"Organization",name:"AnimalTube"},name:v.title,description:v.desc||v.title,thumbnailUrl:v.thumb||POSTER,uploadDate:new Date(v.createdAt).toISOString(),contentUrl:v.url,interactionStatistic:{"@type":"InteractionCounter",interactionType:"https://schema.org/WatchAction",userInteractionCount:v.views||0}})}
+async function like(id){if(!U)return login();try{await api("POST","/api/videos/"+id+"/like");await refresh()}catch(e){alert(e.message)}}
+async function addC(id){const t=$("#ct").value.trim();if(!t)return;try{await api("POST","/api/comments",{vid:id,text:t});$("#ct").value="";loadC(id)}catch(e){alert(e.message)}}
+async function del(id){if(confirm("Usunąć ten film?")){try{await api("DELETE","/api/videos/"+id);await load();go("home")}catch(e){alert(e.message)}}}
+function share(){const u=location.href;navigator.clipboard?.writeText(u).then(()=>alert("Link skopiowany"),()=>prompt("Skopiuj link",u))||prompt("Skopiuj link",u)}
+/* upload */
+function upload(){if(!U){app.innerHTML=`<div class="empty"><p>Aby dodać film, zaloguj się.</p><button class="btn" onclick="login()">Zaloguj się</button></div>`;return}
+ app.innerHTML=`<h2>Dodaj film o zwierzętach</h2><p class="mu">Przed każdym filmem automatycznie odtworzy się intro AnimalTube. Maks. 200 MB (mp4, webm, mov).</p><div class="f">
+ <label>Plik wideo<input type="file" id="uf" accept="video/*"></label><label>Tytuł<input id="ut" maxlength="100"></label><label>Opis<textarea id="ud" rows="4" maxlength="2000"></textarea></label>
+ <label>Kategoria<select id="uc">${CATS.map(c=>`<option>${c}</option>`).join("")}</select></label><label>Tagi (po przecinku)<input id="ug" placeholder="pies, zabawa, szczeniak"></label>
+ <div><button class="btn" id="ub" onclick="doUp()">Opublikuj</button> <span class="mu" id="us"></span></div></div>`}
+function thumb(f){return new Promise(res=>{const v=document.createElement("video"),u=URL.createObjectURL(f);v.muted=true;v.src=u;v.onloadeddata=()=>{v.currentTime=Math.min(1,v.duration/2||0)};v.onseeked=()=>{const c=document.createElement("canvas");c.width=640;c.height=360;c.getContext("2d").drawImage(v,0,0,640,360);c.toBlob(b=>{URL.revokeObjectURL(u);res(b)},"image/jpeg",.8)};v.onerror=()=>res(null)})}
+async function doUp(){const f=$("#uf").files[0],t=$("#ut").value.trim(),s=$("#us");if(!f||!t){s.textContent="Wybierz plik i wpisz tytuł.";return}
+ if(f.size>200*1024*1024){s.textContent="Plik jest za duży (maks. 200 MB).";return}
+ $("#ub").disabled=true;s.textContent="Przygotowanie…";try{const{upload}=await import("https://esm.sh/@vercel/blob@2.9.0/client");
+  const ext=(f.name.split(".").pop()||"mp4").toLowerCase().replace(/[^a-z0-9]/g,"").slice(0,5)||"mp4";
+  const vb=await upload("videos/v."+ext,f,{access:"public",handleUploadUrl:"/api/blob",multipart:f.size>50e6,onUploadProgress:p=>{s.textContent="Przesyłanie… "+Math.round(p.percentage)+"%"}});
+  let th="";const tb=await thumb(f);if(tb)th=(await upload("thumbs/t.jpg",tb,{access:"public",handleUploadUrl:"/api/blob",contentType:"image/jpeg"})).url;
+  const r=await api("POST","/api/videos",{title:t,desc:$("#ud").value.trim(),cat:$("#uc").value,tags:$("#ug").value.trim(),url:vb.url,thumb:th});await load();go("watch-"+r.id)}
+ catch(e){s.textContent="Błąd: "+(e.message||"nie udało się dodać filmu");$("#ub").disabled=false}}
+$("#hl").src=LOGO;init();
+</script>
+</body>
+</html>

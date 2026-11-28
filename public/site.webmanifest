@@ -1,0 +1,1 @@
+{"name":"AnimalTube","short_name":"AnimalTube","description":"Filmy o zwierzętach tworzone przez społeczność","lang":"pl","start_url":"/","display":"standalone","background_color":"#ffffff","theme_color":"#ff6a00","icons":[{"src":"/favicon-192.png","sizes":"192x192","type":"image/png"},{"src":"/favicon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
